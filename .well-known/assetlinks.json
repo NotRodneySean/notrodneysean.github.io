@@ -1,13 +1,12 @@
 [
   {
-    "relation": [
-      "delegate_permission/common.handle_all_urls"
-    ],
+    "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "com.rodneysean.com",
+      "package_name": "com.rodneysean.bool",
       "sha256_cert_fingerprints": [
-        "96:80:F2:5E:A5:17:A0:30:0D:01:B3:A7:D6:87:96:C3:40:B2:82:25:C1:8F:C5:A3:32:BF:7A:61:98:A7:31:2B"
+        "96:80:F2:5E:A5:17:A0:30:0D:01:B3:A7:D6:87:96:C3:40:B2:82:25:C1:8F:C5:A3:32:BF:7A:61:98:A7:31:2B",
+        "69:25:B0:2B:F2:32:42:8C:49:80:F9:89:26:A4:09:8D:93:1C:EE:2A:F4:39:17:90:B4:38:E2:71:3D:50:18:DC"
       ]
     }
   }
